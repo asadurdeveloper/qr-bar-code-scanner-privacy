@@ -1,8 +1,8 @@
-# Privacy Policy — QR & BAR Code Scanner
+# Privacy Policy — QR & Barcode Scanner
 
 **Effective date: November 28, 2026**
 
-QR & BAR Code Scanner (“the app”) is developed by Md Asadur Rahman. This policy explains what the app accesses and how information is handled.
+QR & Barcode Scanner (“the app”) is developed by Md Asadur Rahman. This policy explains what the app accesses and how information is handled.
 
 ## Summary
 
@@ -67,4 +67,4 @@ This policy may be updated if the app’s features or data practices change. The
 For privacy questions, contact **[asadur.developer@gmail.com](mailto:asadur.developer@gmail.com)**.
 
 **Developer:** Md Asadur Rahman  
-**App:** QR & BAR Code Scanner
+**App:** QR & Barcode Scanner
